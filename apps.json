@@ -1,0 +1,33 @@
+{
+  "apps": [
+    {
+      "name": "WankoPaint Retro",
+      "author": "Kevin Reinaga",
+      "publisher": "WankoStore Originals",
+      "category": "Productividad",
+      "rating": "4.9",
+      "url": "https://github.com/TU_USUARIO/TU_REPO/releases/download/v1.0.0/WankoPaintRetro.appx",
+      "description": "Editor rápido de gráficos e íconos pensado para entornos clásicos y pruebas rápidas.",
+      "icon": "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/assets/wankopaint-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/assets/wankopaint-shot1.png",
+        "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/assets/wankopaint-shot2.png"
+      ],
+      "is_original": true
+    },
+    {
+      "name": "Aventura en el Colectivo",
+      "author": "Estudio Local",
+      "publisher": "WankoStore Indies",
+      "category": "Juegos",
+      "rating": "4.7",
+      "url": "https://github.com/TU_USUARIO/TU_REPO/releases/download/v1.0.0/AventuraColectivo.appx",
+      "description": "Juego de plataformas con niveles temáticos, coleccionables y controles simples.",
+      "icon": "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/assets/colectivo-icon.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/TU_USUARIO/TU_REPO/main/assets/colectivo-shot1.png"
+      ],
+      "is_original": false
+    }
+  ]
+}
